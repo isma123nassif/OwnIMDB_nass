@@ -1,0 +1,9 @@
+# dependencies
+node_modules/
+
+# personal IMDb data (never commit your exports)
+data/*.csv
+
+# logs / OS noise
+*.log
+.DS_Store

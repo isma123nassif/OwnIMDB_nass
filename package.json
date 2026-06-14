@@ -1,0 +1,31 @@
+{
+  "name": "ownimdb-nass",
+  "version": "1.2.0",
+  "description": "Stremio/Nuvio addon that serves your IMDb catalog, watched titles and ratings from your exported CSV files",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "stremio",
+    "nuvio",
+    "stremio-addon",
+    "imdb",
+    "ratings",
+    "watchlist"
+  ],
+  "author": "isma123nassif",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isma123nassif/OwnIMDB_nass.git"
+  },
+  "homepage": "https://github.com/isma123nassif/OwnIMDB_nass#readme",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
